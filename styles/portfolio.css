@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* #shared-style */
+
+.font-work-sans{
+    font-family: "work sans",sans-serif ;
+    font-optical-sizing:auto;
+}
+/* main-style */
+
+.banner{
+    
+}
